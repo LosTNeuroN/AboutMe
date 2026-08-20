@@ -4,6 +4,7 @@ Who am I and what this Github is all about...
 ### The Corporate Survivor's Sandbox
 
 **Age:** 40
+
 **Time Served:** 15+ years in the software industrial complex.
 
 Welcome to the digital graveyard of my fleeting dopamine hits. For over a decade and a half, I have traded the prime years of my finite existence to churn out sterile, meticulously documented enterprise code to appease the Jira gods and stakeholders who don't know what an API is.
